@@ -41,17 +41,15 @@ a:focus-visible {
   margin-bottom: 1.625rem;
 }
 
-.monogram {
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
+.profile-link {
+  flex: none;
   border-radius: 0.75rem;
-  background: var(--ink);
-  color: #fff;
-  font-size: 0.8125rem;
-  font-weight: 750;
-  letter-spacing: 0.04em;
+}
+
+.profile-link img {
+  display: block;
+  border-radius: inherit;
+  object-fit: cover;
 }
 
 .contact-links {
