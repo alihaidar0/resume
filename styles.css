@@ -4,6 +4,7 @@
   color: #172039;
   background: #f5f4f0;
   --ink: #172039;
+  --navy: #151f3c;
   --muted: #545d71;
   --line: #dcdfe7;
   --accent: #343e90;
@@ -43,11 +44,12 @@ a:focus-visible {
 
 .profile-link {
   flex: none;
-  border-radius: 0.75rem;
+  border-radius: 0.875rem;
 }
 
 .profile-link img {
   display: block;
+  border: 1px solid var(--navy);
   border-radius: inherit;
   object-fit: cover;
 }
@@ -87,7 +89,7 @@ a:focus-visible {
   padding: clamp(1.75rem, 5.2vw, 4.5rem);
   border-radius: 1.625rem;
   color: #fff;
-  background: radial-gradient(ellipse at 83% 20%, #33427d, transparent 57%), #151f3c;
+  background: radial-gradient(ellipse at 83% 20%, #33427d, transparent 57%), var(--navy);
   box-shadow: 0 20px 42px -31px #25305680;
 }
 
