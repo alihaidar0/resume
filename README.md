@@ -4,7 +4,7 @@
 
 MSc in Artificial Intelligence (with honors), ITMO University
 
-7+ years of commercial software development experience
+I have 7+ years of experience across AI/ML and software engineering.
 
 ## Résumé | Резюме
 

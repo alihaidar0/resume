@@ -1,0 +1,267 @@
+﻿name: Ali Haidar
+headline: AI/ML & Full-Stack Engineer
+language: en
+
+sections:
+  summary: true
+  experience: true
+  projects: false
+  education: true
+  skills: true
+  certifications: true
+  languages: true
+  photo: true
+
+contact:
+  location: Saint Petersburg, Russia · Open to relocation / remote
+  phone:
+    - +971 52 363 2770
+    - +7 931 585 08 58
+  email: alihaidar.199527@gmail.com
+  github_display: github.com/alihaidar0
+  github_url: https://github.com/alihaidar0
+
+summary: AI/ML & Full-Stack Engineer with 7+ years of experience and an MSc (Honors) with a specialization
+  in Artificial Intelligence from ITMO University. Built industrial data pipelines, developed
+  regression models for cost estimation, and implemented component matching to reduce duplicate records.
+  Developed the FastAPI backend for a restaurant chain's bilingual agentic RAG chatbot and shipped a live AI
+  chatbot prototype for a gym on the web and Telegram. Built a retail recommendation system from data collection
+  through model monitoring. Full-stack work includes Python and Go RESTful APIs, React web interfaces, and Flutter
+  apps published on the App Store and Google Play.
+
+# -----------------------------------------------------------------------
+# EXPERIENCE
+# -----------------------------------------------------------------------
+experience:
+  - include: true
+    title: Machine Learning Engineer
+    company: IROS-System
+    location: Saint Petersburg, Russia
+    start: Jul 2023
+    end: Present
+    bullets:
+      - Developed data preprocessing pipelines using Python and pandas to transform industrial data into structured,
+        model-ready datasets.
+      - Developed regression models using scikit-learn for predictive cost estimation.
+      - Implemented a cosine-similarity-based matching system to identify similar components and reduce data
+        duplication.
+
+  - include: true
+    title: Machine Learning & Full-Stack Engineer
+    company: Independent IT Consultant (Freelance)
+    location: ''
+    start: Nov 2022
+    end: Present
+    bullets:
+      - 'Agentic RAG chatbot (restaurant chain): built the backend of a bilingual (RU/EN) LangGraph agent with
+        hybrid search on Weaviate Cloud, served via FastAPI and grounded in client data; traced and monitored
+        with Arize Phoenix (pre-release).'
+      - 'Delivered an AI agent chatbot for a gym client; shipped a live English prototype: web chat and Telegram
+        bot on one agent. Demo: wagami-rag-en-staging.onrender.com · Telegram: t.me/wagami_restaurant_bot'
+      - 'Recommendation system (supermarket chain): built from scratch on transactional and user data, combining
+        deep learning and classical ML (PyTorch, Transformers); owned the full lifecycle from data collection,
+        EDA and prototyping to inference, monitoring and support.'
+      - Validated new algorithms with A/B tests to lift conversion, built customer-insight dashboards, and
+        served ML models in production as microservices via RESTful APIs (Python/Django, Go, PostgreSQL).
+      - 'IoT telematics ("My Car"): helped build streaming in-vehicle sensor data processing and built the
+        real-time Flutter app that visualizes it (WebSockets, Firebase, push notifications).'
+      - Built Flutter and React frontends for client projects and internal tools; containerized with Docker
+        on Linux, following Clean Architecture.
+      - 'Money Scribe (personal finance app, in development): Flutter (Bloc) client for Android, iOS and web
+        with biometric sign-in and push notifications, on a Django REST backend with JWT auth, idempotent writes,
+        Celery, PostgreSQL and Redis; Docker, CI/CD and staging deploys.'
+
+  - include: true
+    title: Full-Stack Engineer (Flutter, Django, React)
+    company: VRoad
+    location: ''
+    start: Nov 2021
+    end: Nov 2022
+    bullets:
+      - 'Delivered commercial products end to end: Flutter apps (iOS/Android, published to the App Store and
+        Google Play) with a Python/Django backend and a React web front end, across e-commerce, AdTech and
+        MedTech.'
+      - 'E-commerce: Tzakartk, an international shopping and gift-delivery app for Syria (MVC), and Danshop,
+        an online shopping app (Provider).'
+      - 'Go Public (AdTech): TV, radio and social media advertising platform on a scalable Bloc architecture.'
+      - 'Adiwah (MedTech): medication and doctor-appointment tracker with smart reminders (MVVM, GetX).'
+      - 'Backend: designed relational schemas and RESTful JSON APIs in Django and Go (PostgreSQL, MySQL), documented
+        in Swagger, with WebSockets for real-time updates.'
+
+  - include: true
+    title: Full-Stack Developer (Flutter, Django, React)
+    company: Easy Soft
+    location: ''
+    start: Oct 2019
+    end: Nov 2021
+    bullets:
+      - 'Developed and maintained Paprika, a FoodTech platform for restaurant table booking, food ordering
+        and delivery: a Flutter mobile app, a Python/Django backend and a React web interface.'
+      - 'Mobile: Flutter client with Firebase authentication, push notifications and real-time databases, plus
+        a real-time courier-tracking module with live geolocation streams.'
+      - 'Backend: RESTful APIs in Python/Django and Go, documented in Swagger, with PostgreSQL storage and WebSockets/Streams
+        for live order and courier updates; Git, Docker and Linux for delivery.'
+
+# -----------------------------------------------------------------------
+# PROJECTS
+# -----------------------------------------------------------------------
+projects: []
+
+# -----------------------------------------------------------------------
+# EDUCATION
+# -----------------------------------------------------------------------
+education:
+  - include: true
+    degree: MSc (Honors), specialization in Artificial Intelligence
+    institution: ITMO University
+    location: Saint Petersburg, Russia
+    start: Oct 2023
+    end: Jul 2025
+    details:
+      - 'Thesis: Real-Time Visual Object Tracking Methods with Deep Learning Techniques.'
+
+# -----------------------------------------------------------------------
+# SKILLS
+# -----------------------------------------------------------------------
+skills:
+  - include: true
+    category: Programming Languages
+    items:
+      - Python
+      - Go
+      - JavaScript
+      - TypeScript
+      - Java
+      - Kotlin
+      - Dart
+      - SQL
+      - Bash
+  - include: true
+    category: Machine Learning & Data Science
+    items:
+      - PyTorch
+      - TensorFlow
+      - scikit-learn
+      - Hugging Face Transformers
+      - pandas
+      - NumPy
+      - Jupyter
+      - MLflow
+      - Machine Learning
+      - Deep Learning
+      - Artificial Neural Networks
+      - Reinforcement Learning
+      - NLP
+      - Recommendation Systems
+      - Computer Vision
+      - Image Processing
+      - OpenCV
+      - EDA
+      - Data Visualization
+      - A/B Testing
+  - include: true
+    category: Generative AI & LLMs (applied)
+    items:
+      - Retrieval-Augmented Generation (RAG)
+      - AI Agents
+      - LangChain
+      - LangGraph
+      - Large Language Models (LLMs)
+      - OpenAI API / LLM APIs
+      - Weaviate
+      - Hybrid Search (Weaviate)
+      - Embeddings & Reranking (Cohere)
+      - Arize Phoenix
+  - include: true
+    category: Backend & Web
+    items:
+      - FastAPI
+      - Django
+      - REST API
+      - GraphQL
+      - WebSockets
+      - Celery
+      - Swagger
+      - React
+  - include: true
+    category: Mobile
+    items:
+      - Flutter
+      - Bloc
+      - GetX
+      - Provider
+      - Riverpod
+      - Android
+  - include: true
+    category: Databases & Cloud
+    items:
+      - PostgreSQL
+      - MySQL
+      - SQLite
+      - Redis
+      - AWS
+      - Google Cloud (GCP)
+      - Firebase (Firestore, Realtime Database, Auth, Cloud Messaging)
+  - include: true
+    category: DevOps & Engineering Practices
+    items:
+      - Docker
+      - Kubernetes
+      - CI/CD (GitHub Actions)
+      - Linux
+      - Git
+      - Clean Architecture
+      - MVVM
+      - MVC
+      - OOP
+
+# -----------------------------------------------------------------------
+# CERTIFICATIONS
+# -----------------------------------------------------------------------
+certifications:
+  - include: true
+    name: Generative AI with Large Language Models
+    issuer: DeepLearning.AI
+    date: Jul 2026
+  - include: true
+    name: Retrieval Augmented Generation (RAG)
+    issuer: DeepLearning.AI
+    date: Jul 2026
+  - include: true
+    name: AI Agents in LangGraph
+    issuer: DeepLearning.AI
+    date: Jun 2026
+  - include: true
+    name: Functions, Tools and Agents with LangChain
+    issuer: DeepLearning.AI
+    date: Jun 2026
+  - include: true
+    name: LangChain for LLM Application Development
+    issuer: DeepLearning.AI
+    date: Jul 2026
+  - include: true
+    name: "LangChain Chat with Your Data"
+    issuer: "DeepLearning.AI"
+    date: "Jul 2026"
+  - include: true
+    name: Knowledge Graphs for RAG
+    issuer: DeepLearning.AI
+    date: Jun 2026
+  - include: true
+    name: Robotics and Artificial Intelligence (Sber × ITMO)
+    issuer: Sberbank-Technology
+    date: Jul 2025
+
+# -----------------------------------------------------------------------
+# LANGUAGES
+# -----------------------------------------------------------------------
+languages:
+  - include: true
+    name: Arabic
+    level: Native
+  - include: true
+    name: English
+    level: B2
+  - include: true
+    name: Russian
+    level: B2

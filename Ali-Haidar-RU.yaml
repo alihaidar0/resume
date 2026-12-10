@@ -1,0 +1,264 @@
+﻿name: Хайдар Али
+headline: AI/ML-инженер и Full-Stack-разработчик
+language: ru
+
+sections:
+  summary: true
+  experience: true
+  projects: false
+  education: true
+  skills: true
+  certifications: true
+  languages: true
+  photo: true
+
+contact:
+  location: Санкт-Петербург, Россия · Готов к переезду и удалённой работе
+  phone:
+    - +971 52 363 2770
+    - +7 931 585 08 58
+  email: alihaidar.199527@gmail.com
+  github_display: github.com/alihaidar0
+  github_url: https://github.com/alihaidar0
+
+summary: AI/ML-инженер и Full-Stack-разработчик с опытом работы более 7 лет и степенью магистра Университета ИТМО
+  (диплом с отличием, специализация «Искусственный интеллект»). Разработал конвейеры обработки промышленных данных,
+  регрессионные модели для оценки стоимости и систему сопоставления компонентов для сокращения числа дубликатов.
+  Разработал на FastAPI серверную часть двуязычного агентного RAG-чат-бота для сети ресторанов и запустил рабочий
+  прототип ИИ-чат-бота для фитнес-клуба в веб-чате и Telegram. Вёл разработку рекомендательной системы для розничной
+  сети от сбора данных до мониторинга модели. Опыт Full-Stack-разработки включает RESTful API на Python и Go,
+  веб-интерфейсы на React и приложения на Flutter, опубликованные в App Store и Google Play.
+
+# -----------------------------------------------------------------------
+# EXPERIENCE
+# -----------------------------------------------------------------------
+experience:
+  - include: true
+    title: Инженер по машинному обучению
+    company: АЙРОС-СИСТЕМ
+    location: Санкт-Петербург, Россия
+    start: июль 2023
+    end: н. в.
+    bullets:
+      - Разработал на Python и pandas конвейеры предобработки, преобразующие промышленные данные в структурированные
+        наборы для машинного обучения.
+      - Разработал регрессионные модели на scikit-learn для прогнозирования стоимости.
+      - Реализовал систему сопоставления по косинусному сходству для поиска схожих компонентов и сокращения
+        числа дубликатов.
+
+  - include: true
+    title: ML-инженер и Full-Stack-разработчик
+    company: Независимый IT-консультант (фриланс)
+    location: ''
+    start: нояб. 2022
+    end: н. в.
+    bullets:
+      - 'Агентный RAG-чат-бот для сети ресторанов: разработал серверную часть двуязычного (RU/EN) агента на LangGraph
+        с гибридным поиском в Weaviate Cloud и API на FastAPI. Агент формирует ответы на основе данных
+        клиента. Для предрелизной версии настроил трассировку и мониторинг в Arize Phoenix.'
+      - 'Разработал чат-бота на базе ИИ-агента для фитнес-клуба и запустил рабочий англоязычный прототип:
+        веб-чат и Telegram-бот используют одного агента. Демо: wagami-rag-en-staging.onrender.com · Telegram: t.me/wagami_restaurant_bot'
+      - 'С нуля разработал рекомендательную систему для сети супермаркетов на данных транзакций и пользователей
+        (глубокое обучение: PyTorch, Transformers; классическое ML). Полный цикл: сбор данных, EDA, прототипирование,
+        инференс, мониторинг и сопровождение.'
+      - Проверял новые алгоритмы A/B-тестами для повышения конверсии, создавал панели клиентской аналитики
+        и развёртывал ML-модели в продакшене как микросервисы с RESTful API (Python/Django, Go, PostgreSQL).
+      - 'IoT-телематика «My Car»: участвовал в разработке потоковой обработки данных автодатчиков; создал Flutter-приложение
+        для визуализации в реальном времени (WebSockets, Firebase, push-уведомления).'
+      - Создавал интерфейсы на Flutter и React для клиентских проектов и внутренних инструментов.
+        Контейнеризировал приложения с помощью Docker в Linux, следуя принципам Clean Architecture.
+      - 'Money Scribe (личные финансы, в разработке): Flutter (Bloc) для Android/iOS/Web, биометрический вход, push-уведомления;
+        Django REST, JWT, идемпотентные операции записи, Celery, PostgreSQL, Redis; Docker, CI/CD, развёртывание
+        в staging.'
+
+  - include: true
+    title: Full-Stack-разработчик (Flutter, Django, React)
+    company: VRoad
+    location: ''
+    start: нояб. 2021
+    end: нояб. 2022
+    bullets:
+      - Выпускал приложения в App Store и Google Play, создавал серверную часть и веб-интерфейсы.
+      - Разрабатывал Tzakartk и Danshop (электронная коммерция), Go Public (реклама) и Adiwah (медицинский трекер).
+      - Проектировал RESTful API на Django и Go, а также схемы баз данных в PostgreSQL и MySQL.
+
+  - include: true
+    title: Full-Stack-разработчик (Flutter, Django, React)
+    company: Easy Soft
+    location: ''
+    start: окт. 2019
+    end: нояб. 2021
+    bullets:
+      - Разрабатывал и сопровождал Paprika, сервис бронирования столиков, заказа и доставки еды.
+      - Реализовал отслеживание курьеров по геолокации и обновление статусов заказов через WebSockets.
+      - Создавал RESTful API для заказов и доставки, вёл документацию в Swagger.
+
+# -----------------------------------------------------------------------
+# PROJECTS
+# -----------------------------------------------------------------------
+projects: []
+
+# -----------------------------------------------------------------------
+# EDUCATION
+# -----------------------------------------------------------------------
+education:
+  - include: true
+    degree: Магистр с отличием, специализация по искусственному интеллекту
+    institution: Университет ИТМО
+    location: Санкт-Петербург, Россия
+    start: окт. 2023
+    end: июль 2025
+    details:
+      - 'ВКР: Методы визуального отслеживания объектов в реальном времени с использованием глубокого обучения.'
+
+# -----------------------------------------------------------------------
+# SKILLS
+# -----------------------------------------------------------------------
+skills:
+  - include: true
+    category: Языки программирования
+    items:
+      - Python
+      - Go
+      - JavaScript
+      - TypeScript
+      - Java
+      - Kotlin
+      - Dart
+      - SQL
+      - Bash
+
+  - include: true
+    category: Машинное обучение и Data Science
+    items:
+      - PyTorch
+      - TensorFlow
+      - scikit-learn
+      - Hugging Face Transformers
+      - pandas
+      - NumPy
+      - Jupyter
+      - MLflow
+      - Машинное обучение
+      - Глубокое обучение
+      - Искусственные нейронные сети
+      - Обучение с подкреплением
+      - NLP
+      - Рекомендательные системы
+      - Компьютерное зрение
+      - Обработка изображений
+      - OpenCV
+      - EDA
+      - Визуализация данных
+      - A/B-тестирование
+
+  - include: true
+    category: Прикладной генеративный ИИ и LLM
+    items:
+      - Retrieval-Augmented Generation (RAG)
+      - AI-агенты
+      - LangChain
+      - LangGraph
+      - Большие языковые модели (LLM)
+      - OpenAI API / LLM APIs
+      - Weaviate
+      - Гибридный поиск (Weaviate)
+      - Эмбеддинги и реранжирование (Cohere)
+      - Arize Phoenix
+
+  - include: true
+    category: Backend и Web
+    items:
+      - FastAPI
+      - Django
+      - REST API
+      - GraphQL
+      - WebSockets
+      - Celery
+      - Swagger
+      - React
+
+  - include: true
+    category: Мобильная разработка
+    items:
+      - Flutter
+      - Bloc
+      - GetX
+      - Provider
+      - Riverpod
+      - Android
+
+  - include: true
+    category: Базы данных и облака
+    items:
+      - PostgreSQL
+      - MySQL
+      - SQLite
+      - Redis
+      - AWS
+      - Google Cloud (GCP)
+      - Firebase (Firestore, Realtime Database, Auth, Cloud Messaging)
+
+  - include: true
+    category: DevOps и инженерные практики
+    items:
+      - Docker
+      - Kubernetes
+      - CI/CD (GitHub Actions)
+      - Linux
+      - Git
+      - Clean Architecture
+      - MVVM
+      - MVC
+      - ООП (OOP)
+
+# -----------------------------------------------------------------------
+# CERTIFICATIONS
+# -----------------------------------------------------------------------
+certifications:
+  - include: true
+    name: Generative AI with Large Language Models
+    issuer: DeepLearning.AI
+    date: июль 2026
+  - include: true
+    name: Retrieval Augmented Generation (RAG)
+    issuer: DeepLearning.AI
+    date: июль 2026
+  - include: true
+    name: AI Agents in LangGraph
+    issuer: DeepLearning.AI
+    date: июнь 2026
+  - include: true
+    name: Functions, Tools and Agents with LangChain
+    issuer: DeepLearning.AI
+    date: июнь 2026
+  - include: true
+    name: LangChain for LLM Application Development
+    issuer: DeepLearning.AI
+    date: июль 2026
+  - include: true
+    name: LangChain Chat with Your Data
+    issuer: DeepLearning.AI
+    date: июль 2026
+  - include: true
+    name: Knowledge Graphs for RAG
+    issuer: DeepLearning.AI
+    date: июнь 2026
+  - include: true
+    name: Robotics and Artificial Intelligence (Sber × ITMO)
+    issuer: Sberbank-Technology
+    date: июль 2025
+
+# -----------------------------------------------------------------------
+# LANGUAGES
+# -----------------------------------------------------------------------
+languages:
+  - include: true
+    name: Арабский
+    level: Родной
+  - include: true
+    name: Английский
+    level: B2
+  - include: true
+    name: Русский
+    level: B2
